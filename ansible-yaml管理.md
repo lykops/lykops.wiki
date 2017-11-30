@@ -1,8 +1,22 @@
-# 建议
+# 写在前面
 
-1、尽量简化，少使用include
+## yaml数据规则
 
-2、每次只写一个playbook
+本系统除了检测是否匹配ansible原生规则外，还增加了一下规则：
+
+	1、roles、include的命名规则：只能为相对路径，而且只能使用字母、数字、_、-等字符；
+	2、入口文件、include文件不能含有include字段
+
+本系统提供了各个模块和roles的例子，[详情](https://github.com/lykops/lykops/tree/master/example/ansible)
+
+## 关于yaml数据展示
+
+编辑和展示yaml时完全根据类型（main是入口文件）和文件进行展示的，会过滤掉重复的文件名。
+
+建议
+
+	1、尽量简化，少使用include
+	2、复杂的roles在展示时页面过于庞大，每次最好只写一个playbook/roles
 
 # 查看
 
