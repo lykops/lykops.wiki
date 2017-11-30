@@ -43,4 +43,9 @@
 
 # 查看详细信息
 
+## 简单
+
+![](https://github.com/lykops/lykops/blob/master/doc/screenshot/%E6%9F%A5%E7%9C%8Bansible%E7%9A%84yaml%E8%AF%A6%E7%BB%86%E5%86%85%E5%AE%B9%EF%BC%88%E5%8D%95%E6%96%87%E4%BB%B6%EF%BC%89.png?raw=true)
+
+## 复杂
 ![查看](https://github.com/lykops/lykops/blob/master/doc/screenshot/%E6%9F%A5%E7%9C%8Bansible%E7%9A%84yaml%E8%AF%A6%E7%BB%86%E4%BF%A1%E6%81%AF%EF%BC%88%E5%AE%8C%E6%95%B4%E7%9A%84roles%EF%BC%89.png?raw=true)
