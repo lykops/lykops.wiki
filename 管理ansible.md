@@ -1,4 +1,4 @@
-可视化、简化执行ansible（[github地址](https://github.com/lykops/ansible "github地址")，该系统称之为原生态ansible，和本系统的ansible进行区分）任务，并提供详细的任务执行报告。
+可视化、简化执行ansible（[github地址](https://github.com/lykops/ansible "github地址")，该系统称之为原生ansible，和本系统的ansible进行区分）任务，并提供详细的任务执行报告。
 
 # 特点
 
